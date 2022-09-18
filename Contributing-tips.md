@@ -1,4 +1,4 @@
-As put in - https://github.com/PrismarineJS/mineflayer#modules - [the Node Way](https://amanhimself.dev/blog/the-node-way/),
+As put in - https://github.com/PrismarineJS/mineflayer#modules - the [Node Way](https://amanhimself.dev/blog/the-node-way/),
 > "When applications are done well, they are just the really application-specific, brackish residue that can't be so easily abstracted away. All the nice, reusable components sublimate away onto github and npm where everybody can collaborate to advance the commons." — substack from ["how I write modules"](https://pinecone-forest.com/lisplang-v0.0.142/Writing-Modules.html)
 
 We as a library want small composable packages that are only good at doing one thing well. If something can be a standalone package, it probably should be. It makes things easier to test and reuse in other projects and provides meaningful abstraction. Which in turn, makes code easier to read and write.
